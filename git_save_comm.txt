@@ -1,0 +1,14 @@
+git init
+git status
+git add testing.py
+git status
+git commit -m "added testing file"
+git config --global user.email sahil765verma@gmail.com
+git config --global user.name save
+git commit -m "added testing file"
+git status
+rm testing.py
+git status
+git restore testing.py
+git status
+history
